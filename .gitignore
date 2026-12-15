@@ -1,0 +1,5 @@
+*.pt
+__pycache__/
+runs/
+checkpoints/
+drive_checkpoints/

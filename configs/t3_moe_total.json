@@ -1,0 +1,11 @@
+{
+ "nome": "t3_moe_total",
+ "modelo": "moe",
+ "cfg": {
+  "n_experts": 8,
+  "top_k": 2,
+  "expert_hidden": 128
+ },
+ "lr_max": 0.002,
+ "aux_coef": 0.01
+}

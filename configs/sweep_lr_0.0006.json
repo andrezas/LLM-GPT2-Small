@@ -1,0 +1,10 @@
+{
+ "nome": "sweep_lr_0.0006",
+ "modelo": "vanilla",
+ "lr_max": 0.0006,
+ "max_passos": 300,
+ "warmup": 30,
+ "guardar": false,
+ "aval": false,
+ "avaliar_no_fim": true
+}

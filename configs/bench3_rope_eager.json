@@ -1,0 +1,13 @@
+{
+ "nome": "bench3_rope_eager",
+ "modelo": "rope",
+ "lr_max": 0.0006,
+ "opts": {
+  "compile": false
+ },
+ "max_passos": 200,
+ "warmup": 20,
+ "guardar": false,
+ "aval": false,
+ "avaliar_no_fim": false
+}

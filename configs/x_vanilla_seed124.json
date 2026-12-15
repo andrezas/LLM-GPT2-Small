@@ -1,0 +1,9 @@
+{
+ "nome": "x_vanilla_seed124",
+ "modelo": "vanilla",
+ "lr_max": 0.002,
+ "semente": 124,
+ "opts": {
+  "compile": false
+ }
+}

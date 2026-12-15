@@ -1,0 +1,5 @@
+{
+ "nome": "t4_rope",
+ "modelo": "rope",
+ "lr_max": 0.002
+}

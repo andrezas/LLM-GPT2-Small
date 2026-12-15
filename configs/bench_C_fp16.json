@@ -1,0 +1,16 @@
+{
+ "nome": "bench_C_fp16",
+ "modelo": "vanilla",
+ "lr_max": 0.0006,
+ "opts": {
+  "amp": true,
+  "sdpa": true,
+  "fused": false,
+  "compile": false
+ },
+ "max_passos": 200,
+ "warmup": 20,
+ "guardar": false,
+ "aval": false,
+ "avaliar_no_fim": false
+}

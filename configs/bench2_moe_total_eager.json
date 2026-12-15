@@ -1,0 +1,19 @@
+{
+ "nome": "bench2_moe_total_eager",
+ "modelo": "moe",
+ "cfg": {
+  "n_experts": 8,
+  "top_k": 2,
+  "expert_hidden": 128
+ },
+ "lr_max": 0.0006,
+ "aux_coef": 0.01,
+ "opts": {
+  "compile": false
+ },
+ "max_passos": 200,
+ "warmup": 20,
+ "guardar": false,
+ "aval": false,
+ "avaliar_no_fim": false
+}

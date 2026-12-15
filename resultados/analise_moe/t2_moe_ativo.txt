@@ -1,0 +1,33 @@
+
+=== especialização por tipo (média entre camadas; TV/piso ≈ 1 → indistinguível de ruído) ===
+           n_tokens     TV  piso_ruido  TV/piso
+grupo                                          
+outros     867677.0  0.196       0.001  418.070
+funcional  477403.0  0.341       0.001  416.006
+pontuacao  151497.0  0.438       0.002  239.255
+citacao     60991.0  0.361       0.003  124.581
+numero      18368.0  0.385       0.005   78.158
+
+=== especialização por centro (média entre camadas; TV/piso ≈ 1 → indistinguível de ruído) ===
+       n_tokens     TV  piso_ruido  TV/piso
+grupo                                      
+CSTR    74131.0  0.044       0.005    7.701
+CEEI   203639.0  0.024       0.005    4.755
+CCT    140532.0  0.028       0.006    4.560
+CCTA    85777.0  0.026       0.006    4.500
+CFP    218491.0  0.032       0.007    4.036
+CDSA    84509.0  0.029       0.007    4.000
+CCJS   102026.0  0.025       0.007    3.166
+CTRN   187094.0  0.017       0.005    3.107
+CES    127505.0  0.019       0.007    2.771
+CH     314026.0  0.018       0.007    2.472
+CCBS    38206.0  0.021       0.011    1.812
+
+=== carga na validação (uniforme = 0.125) ===
+ camada  carga_max  carga_min  entropia_norm
+      0      0.143      0.106          0.997
+      1      0.151      0.080          0.992
+      2      0.154      0.108          0.997
+      3      0.180      0.096          0.990
+
+1,575,936 tokens analisados; arquivos em resultados/analise_moe/t2_moe_ativo/
